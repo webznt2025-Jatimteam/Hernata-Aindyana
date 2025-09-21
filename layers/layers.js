@@ -90,43 +90,43 @@ var lyr_HernataAindyana_3 = new ol.layer.Vector({
     <img src="styles/legend/HernataAindyana_3_37.png" /> 38<br />\
     <img src="styles/legend/HernataAindyana_3_38.png" /> 39<br />\
     <img src="styles/legend/HernataAindyana_3_39.png" /> <br />' });
-var format_OSMROAD_Madiun_4 = new ol.format.GeoJSON();
-var features_OSMROAD_Madiun_4 = format_OSMROAD_Madiun_4.readFeatures(json_OSMROAD_Madiun_4, 
+var format_OSMROADMadiun_4 = new ol.format.GeoJSON();
+var features_OSMROADMadiun_4 = format_OSMROADMadiun_4.readFeatures(json_OSMROADMadiun_4, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_OSMROAD_Madiun_4 = new ol.source.Vector({
+var jsonSource_OSMROADMadiun_4 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_OSMROAD_Madiun_4.addFeatures(features_OSMROAD_Madiun_4);
-var lyr_OSMROAD_Madiun_4 = new ol.layer.Vector({
+jsonSource_OSMROADMadiun_4.addFeatures(features_OSMROADMadiun_4);
+var lyr_OSMROADMadiun_4 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_OSMROAD_Madiun_4, 
-                style: style_OSMROAD_Madiun_4,
-                popuplayertitle: 'OSMROAD_Madiun',
+                source:jsonSource_OSMROADMadiun_4, 
+                style: style_OSMROADMadiun_4,
+                popuplayertitle: 'OSMROAD Madiun',
                 interactive: true,
-    title: 'OSMROAD_Madiun<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_0.png" /> motorway<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_1.png" /> primary<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_2.png" /> secondary<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_3.png" /> tertiary<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_4.png" /> trunk<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_5.png" /> unclassified<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_6.png" /> motorway_link<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_7.png" /> path<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_8.png" /> residential<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_9.png" /> service<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_10.png" /> tertiary_link<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_11.png" /> track<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_12.png" /> trunk_link<br />\
-    <img src="styles/legend/OSMROAD_Madiun_4_13.png" /> <br />' });
+    title: 'OSMROAD Madiun<br />\
+    <img src="styles/legend/OSMROADMadiun_4_0.png" /> motorway<br />\
+    <img src="styles/legend/OSMROADMadiun_4_1.png" /> primary<br />\
+    <img src="styles/legend/OSMROADMadiun_4_2.png" /> secondary<br />\
+    <img src="styles/legend/OSMROADMadiun_4_3.png" /> tertiary<br />\
+    <img src="styles/legend/OSMROADMadiun_4_4.png" /> trunk<br />\
+    <img src="styles/legend/OSMROADMadiun_4_5.png" /> unclassified<br />\
+    <img src="styles/legend/OSMROADMadiun_4_6.png" /> motorway_link<br />\
+    <img src="styles/legend/OSMROADMadiun_4_7.png" /> path<br />\
+    <img src="styles/legend/OSMROADMadiun_4_8.png" /> residential<br />\
+    <img src="styles/legend/OSMROADMadiun_4_9.png" /> service<br />\
+    <img src="styles/legend/OSMROADMadiun_4_10.png" /> tertiary_link<br />\
+    <img src="styles/legend/OSMROADMadiun_4_11.png" /> track<br />\
+    <img src="styles/legend/OSMROADMadiun_4_12.png" /> trunk_link<br />\
+    <img src="styles/legend/OSMROADMadiun_4_13.png" /> <br />' });
 
-lyr_OpenStreetMap_0.setVisible(true);lyr_GoogleSatellite_1.setVisible(true);lyr_GoogleMaps_2.setVisible(true);lyr_HernataAindyana_3.setVisible(true);lyr_OSMROAD_Madiun_4.setVisible(true);
-var layersList = [lyr_OpenStreetMap_0,lyr_GoogleSatellite_1,lyr_GoogleMaps_2,lyr_HernataAindyana_3,lyr_OSMROAD_Madiun_4];
+lyr_OpenStreetMap_0.setVisible(true);lyr_GoogleSatellite_1.setVisible(true);lyr_GoogleMaps_2.setVisible(true);lyr_HernataAindyana_3.setVisible(true);lyr_OSMROADMadiun_4.setVisible(true);
+var layersList = [lyr_OpenStreetMap_0,lyr_GoogleSatellite_1,lyr_GoogleMaps_2,lyr_HernataAindyana_3,lyr_OSMROADMadiun_4];
 lyr_HernataAindyana_3.set('fieldAliases', {'OBJECTID': 'OBJECTID', 'Shape_Leng': 'Shape_Leng', 'Shape_Area': 'Shape_Area', 'NOZN': 'NOZN', 'PENGGUNAAN': 'PENGGUNAAN', 'SMPBKREL': 'SMPBKREL', 'SMPBAKU': 'SMPBAKU', 'NILAIZN': 'NILAIZN', 'JMLSMPL': 'JMLSMPL', 'NILMIN': 'NILMIN', 'NILMAKS': 'NILMAKS', 'WADMKK': 'WADMKK', 'WADMPR': 'WADMPR', 'THNNILAI': 'THNNILAI', 'cluster': 'cluster', 'JNSZN': 'JNSZN', 'Luas_M2': 'Luas_M2', 'HISTZONE': 'HISTZONE', 'Legenda': 'Legenda', });
-lyr_OSMROAD_Madiun_4.set('fieldAliases', {'osm_id': 'osm_id', 'code': 'code', 'fclass': 'fclass', 'name': 'name', 'ref': 'ref', 'oneway': 'oneway', 'maxspeed': 'maxspeed', 'layer': 'layer', 'bridge': 'bridge', 'tunnel': 'tunnel', });
+lyr_OSMROADMadiun_4.set('fieldAliases', {'osm_id': 'osm_id', 'code': 'code', 'fclass': 'fclass', 'name': 'name', 'ref': 'ref', 'oneway': 'oneway', 'maxspeed': 'maxspeed', 'layer': 'layer', 'bridge': 'bridge', 'tunnel': 'tunnel', });
 lyr_HernataAindyana_3.set('fieldImages', {'OBJECTID': 'TextEdit', 'Shape_Leng': 'TextEdit', 'Shape_Area': 'TextEdit', 'NOZN': 'TextEdit', 'PENGGUNAAN': 'TextEdit', 'SMPBKREL': 'TextEdit', 'SMPBAKU': 'TextEdit', 'NILAIZN': 'TextEdit', 'JMLSMPL': 'TextEdit', 'NILMIN': 'TextEdit', 'NILMAKS': 'TextEdit', 'WADMKK': 'TextEdit', 'WADMPR': 'TextEdit', 'THNNILAI': 'TextEdit', 'cluster': 'TextEdit', 'JNSZN': 'Range', 'Luas_M2': 'TextEdit', 'HISTZONE': 'TextEdit', 'Legenda': 'TextEdit', });
-lyr_OSMROAD_Madiun_4.set('fieldImages', {'osm_id': 'TextEdit', 'code': 'Range', 'fclass': 'TextEdit', 'name': 'TextEdit', 'ref': 'TextEdit', 'oneway': 'TextEdit', 'maxspeed': 'Range', 'layer': 'TextEdit', 'bridge': 'TextEdit', 'tunnel': 'TextEdit', });
+lyr_OSMROADMadiun_4.set('fieldImages', {'osm_id': 'TextEdit', 'code': 'Range', 'fclass': 'TextEdit', 'name': 'TextEdit', 'ref': 'TextEdit', 'oneway': 'TextEdit', 'maxspeed': 'Range', 'layer': 'TextEdit', 'bridge': 'TextEdit', 'tunnel': 'TextEdit', });
 lyr_HernataAindyana_3.set('fieldLabels', {'OBJECTID': 'hidden field', 'Shape_Leng': 'hidden field', 'Shape_Area': 'hidden field', 'NOZN': 'inline label - always visible', 'PENGGUNAAN': 'inline label - always visible', 'SMPBKREL': 'hidden field', 'SMPBAKU': 'hidden field', 'NILAIZN': 'hidden field', 'JMLSMPL': 'hidden field', 'NILMIN': 'hidden field', 'NILMAKS': 'hidden field', 'WADMKK': 'hidden field', 'WADMPR': 'hidden field', 'THNNILAI': 'hidden field', 'cluster': 'hidden field', 'JNSZN': 'hidden field', 'Luas_M2': 'inline label - always visible', 'HISTZONE': 'inline label - always visible', 'Legenda': 'no label', });
-lyr_OSMROAD_Madiun_4.set('fieldLabels', {'osm_id': 'no label', 'code': 'no label', 'fclass': 'no label', 'name': 'no label', 'ref': 'no label', 'oneway': 'no label', 'maxspeed': 'no label', 'layer': 'no label', 'bridge': 'no label', 'tunnel': 'no label', });
-lyr_OSMROAD_Madiun_4.on('precompose', function(evt) {
+lyr_OSMROADMadiun_4.set('fieldLabels', {'osm_id': 'no label', 'code': 'no label', 'fclass': 'no label', 'name': 'no label', 'ref': 'no label', 'oneway': 'no label', 'maxspeed': 'no label', 'layer': 'no label', 'bridge': 'no label', 'tunnel': 'no label', });
+lyr_OSMROADMadiun_4.on('precompose', function(evt) {
     evt.context.globalCompositeOperation = 'normal';
 });
